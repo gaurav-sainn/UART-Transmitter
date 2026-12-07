@@ -1,0 +1,1 @@
+c:/quartus/questa_fse/win64/VisualizerRls/bin/viscom.exe -nolock -quiet -jmem_size 541104 work.uart_tx work.uart_tx_tb -quiet -auto_acc_if_foreign -work work +acc -allow_unnamed -o _opt1 -id 1-e4a7a0201ed5-6a980f3d-355-1344 +__betafsm

@@ -1,0 +1,97 @@
+m255
+K4
+z2
+!s12c _opt1
+Z0 !s99 nomlopt
+!s12c _opt
+R0
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/quartus prime projects/UART_Transmitter/simulation/questa
+T_opt
+!i145 1
+!i144 0
+!s110 1788350244
+VST[W_hCH_ChR99og;Cc7k1
+Z2 04 7 4 work uart_tx fast 0
+=1-e4a7a0201ed5-6a980f23-2e5-2d0c
+R0
+Z3 !s12f OEM100
+Z4 !s12b OEM100
+!s124 OEM10U1 
+Z5 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work +acc
+Z6 tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+Z7 OL;O;2025.2;82
+R1
+T_opt1
+!i145 1
+!i144 0
+!s110 1788350270
+VhV7H_;ZZz@l4Q:9>`ITbF3
+R2
+04 10 4 work uart_tx_tb fast 0
+=1-e4a7a0201ed5-6a980f3d-355-1344
+R0
+R3
+R4
+!s124 OEM10U3 
+R5
+o-quiet -auto_acc_if_foreign -work work +acc
+R6
+n@_opt1
+R7
+vuart_tx
+2C:/quartus prime projects/UART_Transmitter/uart_tx.v
+Z8 !s110 1788350242
+!i10b 1
+!s100 B_CaaaUeLNEb:_[3BGQ5;0
+IdG48i^<9ZbC<Db0<K9mTO2
+R1
+w1788346795
+8C:/quartus prime projects/UART_Transmitter/uart_tx.v
+FC:/quartus prime projects/UART_Transmitter/uart_tx.v
+!i122 0
+L0 3 125
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2025.2;82
+r1
+!s85 0
+31
+!s108 1788350241.000000
+!s107 C:/quartus prime projects/UART_Transmitter/uart_tx.v|
+!s90 -reportprogress|300|-work|work|+incdir+C:/quartus prime projects/UART_Transmitter|C:/quartus prime projects/UART_Transmitter/uart_tx.v|
+!i113 0
+Z11 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z12 !s92 -work work {+incdir+C:/quartus prime projects/UART_Transmitter} -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z13 tCvgOpt 0 defaultOptions 1085333592
+vuart_tx_tb
+2C:/quartus prime projects/UART_Transmitter/uart_tx_tb.v
+R8
+!i10b 1
+!s100 mhL6hI]IaPP[eaX2?b5hC2
+I4eeNRI=?lo[6YCP7omg7g3
+R1
+w1788350145
+8C:/quartus prime projects/UART_Transmitter/uart_tx_tb.v
+FC:/quartus prime projects/UART_Transmitter/uart_tx_tb.v
+!i122 1
+L0 3 81
+R9
+R10
+r1
+!s85 0
+31
+!s108 1788350242.000000
+!s107 C:/quartus prime projects/UART_Transmitter/uart_tx_tb.v|
+!s90 -reportprogress|300|-work|work|+incdir+C:/quartus prime projects/UART_Transmitter|C:/quartus prime projects/UART_Transmitter/uart_tx_tb.v|
+!i113 0
+R11
+R12
+R13

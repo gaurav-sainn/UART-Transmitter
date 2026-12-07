@@ -1,0 +1,3 @@
+1 7 uart_tx 7 fast__1 69 C:/quartus prime projects/UART_Transmitter/simulation/questa/rtl_work 0 0 180224 0 138 0
+1 10 uart_tx_tb 4 fast 69 C:/quartus prime projects/UART_Transmitter/simulation/questa/rtl_work 0 0 0 0 94 0
+1 7 uart_tx 4 fast 69 C:/quartus prime projects/UART_Transmitter/simulation/questa/rtl_work 0 0 180224 0 138 0
